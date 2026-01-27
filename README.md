@@ -1,5 +1,9 @@
 # AGON
 
+<p align="center">
+  <img src=".github/assets/logo.png" alt="AGON Logo" width="200"/>
+</p>
+
 [![PyPI version](https://img.shields.io/pypi/v/agon-python.svg)](https://pypi.org/project/agon-python/)
 [![Python versions](https://img.shields.io/pypi/pyversions/agon-python.svg)](https://pypi.org/project/agon-python/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

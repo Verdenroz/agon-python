@@ -5,6 +5,8 @@ repo_name: Verdenroz/agon-python
 
 theme:
   name: material
+  logo: assets/logo.png
+  favicon: assets/logo.png
   font:
     text: Inter
     code: JetBrains Mono
