@@ -10,13 +10,13 @@ theme:
     code: JetBrains Mono
   palette:
     - scheme: default
-      primary: lime
+      primary: teal
       accent: deep purple
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
     - scheme: slate
-      primary: lime
+      primary: teal
       accent: deep purple
       toggle:
         icon: material/weather-sunny
@@ -43,6 +43,7 @@ nav:
       - Rows: formats/rows.md
       - Columns: formats/columns.md
       - Struct: formats/struct.md
+  - Playground: playground.md
   - Benchmarks: benchmarks.md
 
 markdown_extensions:
@@ -66,6 +67,13 @@ markdown_extensions:
   - attr_list
   - md_in_html
 
+extra_css:
+  - stylesheets/playground.css
+
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/chart.js@4
   - javascripts/charts.js
+  - javascripts/agon-rows.js
+  - javascripts/agon-columns.js
+  - javascripts/agon-struct.js
+  - javascripts/playground-ui.js
