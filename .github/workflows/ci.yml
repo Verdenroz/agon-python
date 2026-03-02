@@ -101,7 +101,7 @@ jobs:
         run: uv tool install nox
 
       - name: Download coverage data
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: coverage-data
 
